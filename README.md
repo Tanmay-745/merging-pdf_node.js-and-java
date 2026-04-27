@@ -4,7 +4,13 @@ A modern, premium web application to merge multiple PDFs from a CSV file.
 
 ### 🚀 How to Run
 
-Open a terminal in the project root and run:
+1. **Environment Variables**: Create a `.env` file in the `frontend/` directory with the following variables:
+```env
+VITE_API_URL_NODE=http://localhost:5000
+VITE_API_URL_JAVA=http://localhost:8080
+```
+
+2. Open a terminal in the project root and run:
 ```bash
 npm run dev
 ```
