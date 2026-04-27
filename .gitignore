@@ -1,0 +1,13 @@
+node_modules/
+backend-java/target/
+frontend/build/
+frontend/dist/
+.vscode/
+scratch/
+test.csv
+test_merged.pdf
+test_merged_csv.pdf
+test-folder-output.log
+apache-maven-3.9.6/
+*.env
+.env*

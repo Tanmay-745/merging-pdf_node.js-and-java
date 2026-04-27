@@ -1,0 +1,47 @@
+{
+  "name": "learning-ai",
+  "version": "1.0.0",
+  "description": "A modern, premium web application to merge multiple PDFs from a CSV file.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npm run dev:all",
+    "dev:node": "concurrently \"cd backend && node server.js\" \"cd frontend && npm run dev\"",
+    "dev:java": "concurrently \"cd backend-java && ..\\apache-maven-3.9.6\\bin\\mvn spring-boot:run\" \"cd frontend && npm run dev\"",
+    "dev:all": "concurrently \"cd backend && node server.js\" \"cd backend-java && ..\\apache-maven-3.9.6\\bin\\mvn spring-boot:run\" \"cd frontend && npm run dev\"",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "dependencies": {
+    "ansi-regex": "^5.0.1",
+    "ansi-styles": "^4.3.0",
+    "axios": "^1.15.0",
+    "chalk": "^4.1.2",
+    "cliui": "^8.0.1",
+    "color-convert": "^2.0.1",
+    "color-name": "^1.1.4",
+    "emoji-regex": "^8.0.0",
+    "escalade": "^3.2.0",
+    "form-data": "^4.0.5",
+    "get-caller-file": "^2.0.5",
+    "has-flag": "^4.0.0",
+    "is-fullwidth-code-point": "^3.0.0",
+    "require-directory": "^2.1.1",
+    "rxjs": "^7.8.2",
+    "shell-quote": "^1.8.3",
+    "string-width": "^4.2.3",
+    "strip-ansi": "^6.0.1",
+    "supports-color": "^8.1.1",
+    "tree-kill": "^1.2.2",
+    "tslib": "^2.8.1",
+    "wrap-ansi": "^7.0.0",
+    "y18n": "^5.0.8",
+    "yargs": "^17.7.2",
+    "yargs-parser": "^21.1.1"
+  }
+}
